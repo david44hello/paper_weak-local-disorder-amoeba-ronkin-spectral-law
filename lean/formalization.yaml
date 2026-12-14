@@ -1,0 +1,104 @@
+version: v0.4
+project:
+  name: Spectral limits of two opposite shifts coupled locally at their ends
+  description: >-
+    Lean proves a deterministic spectral law for two oppositely directed
+    chains of length L+1 joined by one local turn at each end. The complex
+    diagonal tends uniformly to zero. The geometric mean of the moduli of
+    all 2(L+1) directed weights tends to r ≥ 0. Every eigenvalue approaches
+    the circle of radius r uniformly in the root index. Counting algebraic
+    multiplicity, spectral averages of every continuous complex test converge
+    to the uniform circle average, including the point mass when r = 0.
+    For each energy E with |E| ≠ r the log modulus of the characteristic
+    polynomial divided by 2(L+1) tends to log(max(r, |E|)). At r = 1 this
+    recovers the two-band Ronkin minimum per orbital. The theorem extends
+    the example in Section 8. The general random lattice law and the full
+    fixed-width end-disorder corollary are outside the comparison.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math-ph, math.SP]
+  msc2020: [15A18, 47B35, 30C15]
+sources:
+- title: Weak Local Disorder Restores the Amoeba–Ronkin Spectral Law in Non-Hermitian Lattices
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25168453
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25168453
+  relationship: adapts
+  note: >-
+    Version 1.03, Section 8 and Corollary 9.2. The comparison adds two
+    directed end links to the opposite shifts and allows general weights.
+    The resulting deterministic theorem is an extension of the example,
+    distinct from the paper's ensemble of random perturbations.
+- title: Amoeba Formulation of Non-Bloch Band Theory in Arbitrary Dimensions
+  authors: [Hong-Yi Wang, Fei Song, Zhong Wang]
+  id: 10.1103/PhysRevX.14.021011
+  type: paper
+  location: https://doi.org/10.1103/PhysRevX.14.021011
+  relationship: background
+  note: >-
+    Background on the amoeba formulation of non-Hermitian spectra.
+    The proof takes no conjectural spectral law as input.
+status:
+  completeness: partial
+  scope: >-
+    LoopSpectrum.local_loop_spectral_law is the sole compared theorem.
+    It assumes only a nonnegative limiting radius and the two stated
+    limits on the entries. RegistryChallenge has one deliberate comparison
+    placeholder. RegistrySolution and the supporting library have no open
+    proofs or custom axioms. The 28 supporting declarations in AmoebaRonkin
+    are separate. Five use explicit input structures. In particular,
+    the fixed-energy almost-sure deduction for an abstract observable
+    assumes the minor, integral, continuity, upper and deviation estimates.
+    The identification of those data with the random lattice ensemble
+    and the general weak spectral law remain outside the formalization.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction, OpenAI Codex formulated and proved
+      the deterministic spectral theorem and prepared the comparison.
+      Google Gemini developed the supporting library. Separate OpenAI
+      Codex and Google Gemini sessions independently reviewed the
+      statement and its scope. No human review is claimed.
+fidelity:
+  divergences: >-
+    The ordering follows one chain forward and the other backward.
+    Each turn joins the two orbitals locally, one at each end. The proof computes
+    the characteristic polynomial and uses power sums, uniform radial
+    control and Mathlib's complex Stone–Weierstrass theorem. It makes no
+    independence or small-ball assumption. It gives no log-determinant
+    limit on the circle. The paper uses a per-cell normalization, twice
+    the per-orbital normalization here for two bands. The interpretation
+    via the paper's Ronkin formula is separate from the explicit limit.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  - Google Gemini
+  notes: >-
+    Independent sessions checked the cycle, the limiting radius including
+    missing links, algebraic multiplicity, the off-circle restriction and
+    the two-band normalization against the source example.
+alignment:
+  namespace: LoopSpectrum
+  statements:
+  - source: >-
+      For each natural L set n = 2(L+1). Take arbitrary complex vectors
+      v and w indexed cyclically modulo n. The matrix has diagonal v_i,
+      entry w_i at row i and column i+1 modulo n, and zeros elsewhere.
+      Suppose max_i |v_i| tends to zero and |product_i w_i|^(1/n)
+      tends to r ≥ 0. Then the maximum of ||z|−r| over all eigenvalues
+      tends to zero. For each continuous f from the complex plane to
+      itself, the sum of f over the characteristic roots with multiplicity
+      divided by n tends to its uniform mean on |z| = r, equal to f(0)
+      when r = 0. For every complex E with |E| ≠ r the log modulus
+      of det(EI−A) divided by n tends to log(max(r, |E|)).
+    lean: LoopSpectrum.local_loop_spectral_law
+    module: RegistryChallenge
+    status: proved

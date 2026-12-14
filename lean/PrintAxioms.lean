@@ -1,0 +1,42 @@
+/- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE. -/
+module
+import AmoebaRonkin
+import RegistrySolution
+
+#check @LoopSpectrum.local_loop_spectral_law
+#print axioms LoopSpectrum.local_loop_spectral_law
+
+#check @AmoebaRonkin.thm_1_amoeba_ronkin_spectral_law
+#check @AmoebaRonkin.cor_9_1_every_fixed_energy_dichotomy
+#check @AmoebaRonkin.cor_9_2_one_dim_fixed_width_ends
+#check @AmoebaRonkin.cor_9_3_gaussian_disorder_extension
+#check @AmoebaRonkin.thm_structural_controls_and_crease_benchmarks
+
+#print axioms AmoebaRonkin.radial_bijection_bilipschitz
+#print axioms AmoebaRonkin.ronkin_convex_lipschitz_and_poly_root_bound
+#print axioms AmoebaRonkin.tilted_minor_similarity_and_slope_identity
+#print axioms AmoebaRonkin.smooth_ronkin_ball_minimizer_and_current_exponents
+#print axioms AmoebaRonkin.collar_capacity_and_radial_flow_conservation
+#print axioms AmoebaRonkin.multiaffine_matched_coefficient_extraction
+#print axioms AmoebaRonkin.jensen_poly_lower_and_equicontinuity_limit
+#print axioms AmoebaRonkin.entrywise_log_clipping_and_continuity
+#print axioms AmoebaRonkin.subexponential_martingale_tail_optimization
+#print axioms AmoebaRonkin.gaussian_truncation_and_tail_split
+#print axioms AmoebaRonkin.bernoulli_hoeffding_and_pgf_bound
+#print axioms AmoebaRonkin.hermitian_det_pgf_eigenvalue_product
+#print axioms AmoebaRonkin.surface_prefix_flow_conservation_and_load
+#print axioms AmoebaRonkin.doubly_stochastic_hall_perfect_matching
+#print axioms AmoebaRonkin.decoupled_twoband_ronkin_and_shift_contrast
+#print axioms AmoebaRonkin.convex_hull_zero_separation_dichotomy
+#print axioms AmoebaRonkin.one_dim_balanced_minor_markov_bound
+#print axioms AmoebaRonkin.multiband_crease_symmetry_and_forward_diff
+#print axioms AmoebaRonkin.nv_amoeba_ronkin_input
+#print axioms AmoebaRonkin.nv_fixed_energy_input
+#print axioms AmoebaRonkin.nv_one_dim_end_disorder_input
+#print axioms AmoebaRonkin.nv_gaussian_disorder_input
+#print axioms AmoebaRonkin.nv_structural_control_input
+#print axioms AmoebaRonkin.thm_1_amoeba_ronkin_spectral_law
+#print axioms AmoebaRonkin.cor_9_1_every_fixed_energy_dichotomy
+#print axioms AmoebaRonkin.cor_9_2_one_dim_fixed_width_ends
+#print axioms AmoebaRonkin.cor_9_3_gaussian_disorder_extension
+#print axioms AmoebaRonkin.thm_structural_controls_and_crease_benchmarks
