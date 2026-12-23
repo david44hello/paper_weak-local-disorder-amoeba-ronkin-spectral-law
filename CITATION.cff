@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this manuscript, please cite it as below."
 type: article
 title: "Weak Local Disorder Restores the Amoeba-Ronkin Spectral Law in Non-Hermitian Lattices"
-version: "v3"
+version: "v4"
 date-released: "2026-12-20"
 doi: "10.5281/zenodo.25168453"
 url: "https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law"
