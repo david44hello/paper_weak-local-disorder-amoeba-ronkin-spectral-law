@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-26 02:25:29 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 4b1787ecff3f00573c5863b8306fd657ce6e1547b481c000ce39f6f7aeffa3e9
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-26 02:25:22 UTC (signed by DigiCert, serial 0xE96DEE27F73C36624E8D0A2E90D957F0; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-26 02:25 UTC (3 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981632 at 2026-12-26 03:16:34 UTC (block hash 00000000000000000001088c7e35e4c9b9676d4221b20e6da1d25b6a03839f78; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 4b1787ecff3f00573c5863b8306fd657ce6e1547b481c000ce39f6f7aeffa3e9) at 2026-12-26 02:25:22 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): weak_local_disorder_amoeba_ronkin_spectral_law_v5.pdf.tsr certifies weak_local_disorder_amoeba_ronkin_spectral_law_v5.pdf (SHA-256 bf69b23835747ee00106acf1d391400731187ba34f5d47d34c778852b726c1b2) at 2026-12-26 02:25:22 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 4b1787ecff3f00573c5863b8306fd657ce6e1547b481c000ce39f6f7aeffa3e9) — Pending Bitcoin confirmation — submitted 2026-12-26 02:25 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): weak_local_disorder_amoeba_ronkin_spectral_law_v5.pdf.ots certifies weak_local_disorder_amoeba_ronkin_spectral_law_v5.pdf (SHA-256 bf69b23835747ee00106acf1d391400731187ba34f5d47d34c778852b726c1b2) — Pending Bitcoin confirmation — submitted 2026-12-26 02:25 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 4b1787ecff3f00573c5863b8306fd657ce6e1547b481c000ce39f6f7aeffa3e9) — Confirmed in Bitcoin block #981632 at 2026-12-26 03:16:34 UTC (block 00000000000000000001088c7e35e4c9b9676d4221b20e6da1d25b6a03839f78).
+- OpenTimestamps (.ots): weak_local_disorder_amoeba_ronkin_spectral_law_v5.pdf.ots certifies weak_local_disorder_amoeba_ronkin_spectral_law_v5.pdf (SHA-256 bf69b23835747ee00106acf1d391400731187ba34f5d47d34c778852b726c1b2) — Confirmed in Bitcoin block #981632 at 2026-12-26 03:16:34 UTC (block 00000000000000000001088c7e35e4c9b9676d4221b20e6da1d25b6a03839f78).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
