@@ -96,9 +96,11 @@ status:
     LoopSpectrum.local_loop_spectral_law and 28 supporting declarations remain
     in RegistrySolution and AmoebaRonkin.Paper.Statements outside the
     comparison (five of the 28 are older deductions from assumed input
-    structures, and five show that those structures can be inhabited). Four
+    structures, and five show that those structures can be inhabited). The supporting Section 10.1
+    deductions assume invariance, zero orbit average, minimality of R_C at zero and its local
+    constancy there. These four steps of the paper are outside the five compared proofs. Four
     lemmas and the
-    unit-square profile in AmoebaRonkin.Paper.Consistency inhabit the symbol,
+    profile of the open square (-1,1)^2 of side two in AmoebaRonkin.Paper.Consistency inhabit the symbol,
     domain, amplitude (for bounded disorder and Gaussian collar), and
     infinite-product bounded and Gaussian disorder hypotheses in d = 2.
   sorry_count: 0
