@@ -1,0 +1,185 @@
+version: v0.4
+project:
+  name: Weak local disorder restores the amoeba–Ronkin spectral law in non-Hermitian lattices
+  description: >-
+    Lean 4 formalization of Theorem 1 and Corollaries 9.1–9.3 of "Weak Local
+    Disorder Restores the Amoeba–Ronkin Spectral Law in Non-Hermitian Lattices".
+    For d >= 2, on open positive Lipschitz-radial domains, the independent
+    bounded anti-concentrated or Gaussian disorder acts on all orbital pairs
+    within range K >= K_*(d, b, r_0, m, M, D), either in the boundary collar of
+    width w = L^(1 - 1/(2(d+10))) (or w = L^(7/8) when d = 2), with
+    0 < eps_L <= C, or in the whole sample, with 0 < eps_L -> 0; in both cases
+    (w/L)|log eps_L| -> 0 for this w. For d = 1, on bounded intervals with
+    endpoints a0 < b0, it acts on all orbital pairs inside each of the two end
+    blocks of M_end >= M_* sites (0 < eps_L <= C) or on a range-K support
+    containing them (0 < eps_L -> 0), with |log eps_L|/L -> 0. Gaussian bulk
+    disorder also requires eps_L sqrt(log L) -> 0. Lean proves almost-sure
+    convergence of normalized log-determinants to the amoeba–Ronkin potential
+    at every fixed energy (in the extended reals) and jointly at planar-a.e.
+    energy, and weak convergence of the empirical spectral measure to
+    (2 pi b)^(-1) Delta_E phi.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [math-ph, math.SP]
+  msc2020: [47B35, 82B44, 14T15, 60B20]
+sources:
+- title: Weak Local Disorder Restores the Amoeba–Ronkin Spectral Law in Non-Hermitian Lattices
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25550555
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25550555
+  relationship: formalizes
+  note: >-
+    Version 4 (whose Footnote 2 describes the earlier partial formalization;
+    this entry formalizes Theorem 1 and Corollaries 9.1–9.3, for d >= 2 on open
+    domains; the closed-domain variant and the remark that convex bodies belong
+    to the class are not stated). Formalizes Theorem 1 (Section 1.1) and
+    Corollaries 9.1, 9.2, and 9.3 (Section 9) directly on the paper's
+    finite-range matrix Laurent symbols, open Lipschitz-radial domains, lattice
+    sections, and local disorder ensembles.
+- title: Amoeba Formulation of Non-Bloch Band Theory in Arbitrary Dimensions
+  authors: [Hong-Yi Wang, Fei Song, Zhong Wang]
+  id: 10.1103/PhysRevX.14.021011
+  type: paper
+  location: https://doi.org/10.1103/PhysRevX.14.021011
+  relationship: background
+  note: >-
+    Background on the amoeba formulation of non-Hermitian spectra.
+    The proofs take no conjectural spectral law as input.
+- title: "HotSpots Green identity (OAI/Analysis/HotSpots/Green.lean)"
+  authors: [OpenAI]
+  id: https://github.com/openai/math
+  type: software
+  location: https://github.com/openai/math
+  relationship: adapts
+  note: >-
+    Apache-2.0 planar logarithmic Green identity adapted in
+    AmoebaRonkin/Foundations/GreenLaplacian.lean.
+- title: "physlib (QuantumInfo/ForMathlib/Majorization.lean)"
+  authors: [Alex Meiburg]
+  id: https://github.com/Timeroot/physlib
+  type: software
+  location: https://github.com/Timeroot/physlib
+  relationship: adapts
+  note: >-
+    Apache-2.0 rectangular Cauchy–Binet formula adapted in
+    AmoebaRonkin/Foundations/CauchyBinet.lean.
+related_formalizations:
+- id: https://github.com/david44hello/paper_weak-local-disorder-amoeba-ronkin-spectral-law/tree/v2.01/lean
+  relationship: builds-on
+  note: >-
+    Earlier public release (PALOMAR-2026-12-18-000026, commit 6f84bb9a71),
+    which formalized LoopSpectrum.local_loop_spectral_law and the 28 supporting
+    declarations retained in RegistrySolution.lean and
+    AmoebaRonkin/Paper/Statements.lean; this release adds complete
+    unconditional proofs of Theorem 1 and Corollaries 9.1–9.3.
+- id: https://github.com/openai/math
+  relationship: adapts
+  note: >-
+    Apache-2.0 planar logarithmic Green identity (OAI/Analysis/HotSpots/Green.lean)
+    adapted in AmoebaRonkin/Foundations/GreenLaplacian.lean.
+- id: https://github.com/Timeroot/physlib
+  relationship: adapts
+  note: >-
+    Apache-2.0 rectangular Cauchy–Binet formula (QuantumInfo/ForMathlib/Majorization.lean)
+    adapted in AmoebaRonkin/Foundations/CauchyBinet.lean.
+status:
+  completeness: complete
+  scope: >-
+    All five compared theorems in comparator.json — Theorem 1, Corollary 9.1,
+    Corollary 9.2, and Corollary 9.3 (both d >= 2 and d = 1) — are fully proved
+    in RegistrySolution and AmoebaRonkin with zero open proofs and strictly
+    within Lean's three standard axioms [propext, Classical.choice, Quot.sound].
+    RegistryChallenge contains five deliberate comparison placeholders.
+    LoopSpectrum.local_loop_spectral_law and 28 supporting declarations remain
+    in RegistrySolution and AmoebaRonkin.Paper.Statements outside the
+    comparison (five of the 28 are older deductions from assumed input
+    structures, and five show that those structures can be inhabited). Four
+    lemmas and the
+    unit-square profile in AmoebaRonkin.Paper.Consistency inhabit the symbol,
+    domain, amplitude (for bounded disorder and Gaussian collar), and
+    infinite-product bounded and Gaussian disorder hypotheses in d = 2.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Claude, Gemini, ChatGPT]
+    tool_setup: "Written with the help of AI: Claude, Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    Theorem 1 and Corollaries 9.1–9.3 are formalized directly on the paper's
+    finite-range matrix Laurent symbols, open positive Lipschitz-radial domains
+    (0 <= t < 1; the closed-boundary variant 0 <= t <= 1 is not stated), lattice sections, boundary collars or 1D fixed-width ends, and
+    independent bounded anti-concentrated or Gaussian disorder ensembles.
+    Theorem 1 includes the fixed-energy convergence clause for every E with
+    nonzero constant term, and Corollaries 9.2 and 9.3 (both d >= 2 and d = 1)
+    include extended-real convergence at every fixed E. The distributional
+    Laplacian
+    characterization explicitly includes local integrability of the limiting
+    potential. In Corollary 9.2 and Corollary 9.3 (d = 1), open, closed, and
+    half-open intervals are parameterized by Boolean endpoint flags, and
+    fixed-range bulk supports are required to contain the end blocks (the two
+    end blocks are disjoint for all sufficiently large L).
+review:
+  status: agent-reviewed
+  reviewers: [Claude]
+  notes: "Claude compared each Lean statement in this entry with the paper. Lean's kernel and lake comparator checked the proofs."
+alignment:
+  namespace: AmoebaRonkin.Paper
+  statements:
+  - source: >-
+      Theorem 1 (Section 1.1): Universal amoeba–Ronkin spectral law in every
+      dimension d >= 2 and band count b >= 1 on open positive Lipschitz-radial
+      domains under independent, uniformly bounded, uniformly anti-concentrated
+      disorder on all orbital pairs within range K >= K_*(d, b, r_0, m, M, D)
+      in the boundary collar of width w = L^(1 - 1/(2(d+10))), or L^(7/8) when
+      d = 2 (with 0 < eps_L <= C), or in the bulk (with 0 < eps_L -> 0), under
+      (w/L)|log eps_L| -> 0; proves fixed-energy convergence for nonzero constant term, planar-a.e.
+      convergence, and weak spectral measure convergence to
+      (2 pi b)^(-1) Delta_E phi.
+    lean: AmoebaRonkin.Paper.thm_1_universal_amoeba_ronkin_spectral_law
+    module: RegistryChallenge
+    status: proved
+  - source: >-
+      Corollary 9.1 (Section 9): Under the hypotheses of Theorem 1, almost-sure
+      extended-real convergence of the normalized log-determinant to the
+      extended-real amoeba potential at every fixed complex energy E (with null
+      set possibly depending on E), including the -infty branch.
+    lean: AmoebaRonkin.Paper.cor_9_1_every_fixed_energy
+    module: RegistryChallenge
+    status: proved
+  - source: >-
+      Corollary 9.2 (Section 9): One-dimensional multiband sections of an open,
+      closed, or half-open bounded interval with endpoints a0 < b0, with
+      independent, uniformly bounded, uniformly anti-concentrated disorder on
+      all orbital pairs inside each end block of M_end >= M_* sites (with
+      0 < eps_L <= C), or on a range-K bulk support containing these blocks
+      (with M_end <= K + 1 and 0 < eps_L -> 0), under |log eps_L|/L -> 0;
+      proves fixed-energy EReal convergence, planar-a.e. convergence, and weak
+      spectral measure convergence.
+    lean: AmoebaRonkin.Paper.cor_9_2_one_dim_fixed_width_ends
+    module: RegistryChallenge
+    status: proved
+  - source: >-
+      Corollary 9.3 (Section 9, d >= 2): Extension of Theorem 1 and
+      Corollary 9.1 to independent standard real or circular complex Gaussian
+      disorder on all orbital pairs within range K >= K_* with 0 < eps_L and
+      (w/L)|log eps_L| -> 0 in both collar (eps_L <= C) and bulk modes, and
+      additionally eps_L sqrt(log L) -> 0 in bulk mode.
+    lean: AmoebaRonkin.Paper.cor_9_3_gaussian_disorder_higher_dim
+    module: RegistryChallenge
+    status: proved
+  - source: >-
+      Corollary 9.3 (Section 9, d = 1): Extension of Corollary 9.2 to
+      independent standard real or circular complex Gaussian disorder on all
+      orbital pairs inside each end block of M_end >= M_* sites (with
+      eps_L <= C) or on range-K bulk supports containing these pairs (with
+      M_end <= K + 1), with 0 < eps_L and |log eps_L|/L -> 0 in both modes
+      and additionally eps_L sqrt(log L) -> 0 in bulk mode.
+    lean: AmoebaRonkin.Paper.cor_9_3_gaussian_disorder_one_dim
+    module: RegistryChallenge
+    status: proved

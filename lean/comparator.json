@@ -1,0 +1,17 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "RegistrySolution",
+  "theorem_names": [
+    "AmoebaRonkin.Paper.thm_1_universal_amoeba_ronkin_spectral_law",
+    "AmoebaRonkin.Paper.cor_9_1_every_fixed_energy",
+    "AmoebaRonkin.Paper.cor_9_2_one_dim_fixed_width_ends",
+    "AmoebaRonkin.Paper.cor_9_3_gaussian_disorder_higher_dim",
+    "AmoebaRonkin.Paper.cor_9_3_gaussian_disorder_one_dim"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
