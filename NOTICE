@@ -1,0 +1,7 @@
+Copyright (C) Dave Goel 2026--now.
+
+This repository includes code adapted under the Apache License 2.0 from:
+- https://github.com/openai/math (`OAI/Analysis/HotSpots/Green.lean`),
+  adapted in `lean/AmoebaRonkin/Foundations/GreenLaplacian.lean`.
+- https://github.com/Timeroot/physlib (`QuantumInfo/ForMathlib/Majorization.lean`),
+  adapted in `lean/AmoebaRonkin/Foundations/CauchyBinet.lean`.
